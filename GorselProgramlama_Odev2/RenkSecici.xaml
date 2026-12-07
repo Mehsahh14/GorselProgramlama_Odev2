@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlama_Odev2.RenkSecici"
+             Title="Renk Seçici">
+
+  
+    <VerticalStackLayout Padding="25" VerticalOptions="Center">
+
+        <Frame BackgroundColor="White" CornerRadius="10" Padding="20">
+            <VerticalStackLayout Spacing="12">
+
+                <Label Text="Renk Seçici" 
+                       FontSize="20" 
+                       FontAttributes="Bold" 
+                       HorizontalOptions="Center" />
+
+                <HorizontalStackLayout Spacing="5">
+                    <Label Text="Kırmızı:" TextColor="Red" FontAttributes="Bold" />
+                    <Label x:Name="lblKirmizi" Text="73" TextColor="Red" />
+                </HorizontalStackLayout>
+                <Slider x:Name="sldKirmizi" Minimum="0" Maximum="255" 
+                        MinimumTrackColor="Red" ThumbColor="Red" 
+                        ValueChanged="Slider_ValueChanged" />
+
+      
+                <HorizontalStackLayout Spacing="5">
+                    <Label Text="Yeşil:" TextColor="Green" FontAttributes="Bold" />
+                    <Label x:Name="lblYeşil" Text="47" TextColor="Green" />
+                </HorizontalStackLayout>
+                <Slider x:Name="sldYeşil" Minimum="0" Maximum="255" 
+                        MinimumTrackColor="Green" ThumbColor="Green" 
+                        ValueChanged="Slider_ValueChanged" />
+
+               
+                <HorizontalStackLayout Spacing="5">
+                    <Label Text="Mavi:" TextColor="Blue" FontAttributes="Bold" />
+                    <Label x:Name="lblMavi" Text="153" TextColor="Blue" />
+                </HorizontalStackLayout>
+                <Slider x:Name="sldMavi" Minimum="0" Maximum="255" 
+                        MinimumTrackColor="Blue" ThumbColor="Blue" 
+                        ValueChanged="Slider_ValueChanged" />
+
+               
+                <Label x:Name="lblHex" Text="#492F99"  FontSize="18" FontAttributes="Bold"  HorizontalOptions="Center"  Margin="0,10,0,5" />
+
+                
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="15">
+                    <Button Text="Kopyala" Clicked="BtnKopyala_Clicked" />
+                    <Button Text="Rastgele Renk" Clicked="BtnRastgele_Clicked" />
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>

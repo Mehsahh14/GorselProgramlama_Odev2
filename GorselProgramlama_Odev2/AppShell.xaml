@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="GorselProgramlama_Odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:GorselProgramlama_Odev2"
+    Title="GorselProgramlama_Odev2">
+
+    <ShellContent
+        Title="Anasayfa"
+        Icon="ev.png"
+        ContentTemplate="{DataTemplate local:Anasayfa}"
+        Route="Anasayfa" />
+
+    <ShellContent
+        Title="Kredi Hesaplama"
+        Icon="kredi.png"
+        ContentTemplate="{DataTemplate local:KrediHesaplama}"
+        Route="KrediHesaplama" />
+
+    <ShellContent
+         Title="Vücut Kitle İndeksi Hesaplama"
+         Icon="vki.png"
+         ContentTemplate="{DataTemplate local:Vki_Hesaplama}"
+         Route="Vki_Hesaplama" />
+    <ShellContent
+        Title="Renk Seçimi"
+        Icon="renksec.jpg"
+        ContentTemplate="{DataTemplate local:RenkSecici}"
+        Route="RenkSecici" />
+</Shell>

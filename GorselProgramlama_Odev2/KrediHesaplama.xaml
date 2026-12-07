@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlama_Odev2.KrediHesaplama"
+             Title="KrediHesaplama">
+    <VerticalStackLayout Padding="20" VerticalOptions="Center" >
+        <Border Stroke="DodgerBlue" StrokeThickness="2" BackgroundColor="LightSteelBlue" Padding="10" >
+
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto" 
+              ColumnDefinitions="*,*" 
+              ColumnSpacing="15" 
+              RowSpacing="15"
+              HorizontalOptions="Center" >
+
+
+                <Label Text="Kredi Türü Seçiniz: " TextColor="Black" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" HorizontalOptions="End" VerticalOptions="Center"/>
+                <Picker x:Name="picker"  BackgroundColor="White" TextColor="Black" FontAttributes="Bold"  HorizontalOptions="Start" VerticalOptions="Center"  Grid.Row="0" Grid.Column="1">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>İhtiyaç Kredisi</x:String>
+                            <x:String>Taşıt Kredisi</x:String>
+                            <x:String>Konut Kredisi</x:String>
+                            <x:String>Ticari Kredi</x:String>
+                          
+                        </x:Array>
+                    </Picker.ItemsSource>
+                </Picker>
+
+                <Label Text="Kredi Tutarı(TL): " TextColor="Black" Grid.Row="1" Grid.Column="0" FontAttributes="Bold" HorizontalOptions="End" VerticalOptions="Center"/>
+                <Entry x:Name="krediTutariEntry" Placeholder="Kredi Tutarını Giriniz" Keyboard="Numeric" TextColor="Black" FontAttributes="Bold" BackgroundColor="White" Grid.Row="1" Grid.Column="1" HorizontalOptions="Start" VerticalOptions="Center" WidthRequest="170"/>
+
+                <Label Text="Faiz Oranı(%): " TextColor="Black"   Grid.Row="2" Grid.Column="0" FontAttributes="Bold" HorizontalOptions="End" VerticalOptions="Center"/>
+                <Entry x:Name="faizOraniEntry" Placeholder="Faiz Oranını Giriniz" Keyboard="Numeric" TextColor="Black" FontAttributes="Bold" BackgroundColor="White" Grid.Row="2" Grid.Column="1" HorizontalOptions="Start" VerticalOptions="Center" WidthRequest="170"/>
+
+                <Label Text="Vade(Ay): " TextColor="Black" Grid.Row="3" Grid.Column="0" FontAttributes="Bold" HorizontalOptions="End" VerticalOptions="Center"/>
+                <Label x:Name="vadelbl"  TextColor="Black" FontAttributes="Bold" Grid.Row="3" Grid.Column="1" HorizontalOptions="Start" VerticalOptions="Center" WidthRequest="170" />
+
+                <Slider x:Name="sldVade" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Minimum="1" Maximum="60" MinimumTrackColor="DarkBlue" MaximumTrackColor="White" ValueChanged="sldVade_ValueChanged" />
+
+                    
+                <Label x:Name="aylikTaksitLabel" Text="Aylık Taksit: " TextColor="Black" Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="Bold" HorizontalOptions="Center"/>
+                <Label x:Name="toplamOdemeLabel" Text="Toplam Ödeme: " TextColor="Black" Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="Bold" HorizontalOptions="Center"/>
+                <Label x:Name="toplamFaizLabel" Text="Toplam Faiz: " TextColor="Black" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="2" FontAttributes="Bold" HorizontalOptions="Center"/>
+   
+
+                <Button Text="Hesapla" Clicked="HesaplaButton_Clicked" Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="2" HorizontalOptions="Center" WidthRequest="200"/>
+
+            </Grid>
+        </Border>
+    </VerticalStackLayout>
+</ContentPage>
